@@ -49,16 +49,16 @@
 ![image](https://github.com/user-attachments/assets/042736be-8fad-47f8-8d78-e7456e2204c3)
 
 ### Formulario de información personal
-- What’s your first name? [My name is jeisson]
-- What’s your last name? [My last name is Llarave]
-- What’s your nationality? [I'm Colombian and linving bogota]
-- What is your occupation? [I'm software develoment]
-- How old are you? [I'm 29 years old]
-- Where do you live? [I live in Bogota, Colombian]
-- What’s your email address? [it's Iamjeisson@email.com]
-- What’s your marital status? [I am married]
-- Are you part of a minority group (indigenous groups or disabled)? [I don't belong to any]
-- What is your phone number? [it's (+57) 3333333333]
+- **What’s your first name?** [My name is jeisson]
+- **What’s your last name?** [My last name is Llarave]
+- **What’s your nationality?** [I'm Colombian and linving bogota]
+- **What is your occupation?** [I'm software develoment]
+- **How old are you?** [I'm 29 years old]
+- **Where do you live?** [I live in Bogota, Colombian]
+- **What’s your email address?** [it's Iamjeisson@email.com]
+- **What’s your marital status?** [I am married]
+- **Are you part of a minority group (indigenous groups or disabled)?** [I don't belong to any]
+- **What is your phone number?** [it's (+57) 3333333333]
 
 
 
